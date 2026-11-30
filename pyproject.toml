@@ -20,8 +20,8 @@ classifiers = [
 ]
 dependencies = [
     # Pipeboard connects over Streamable HTTP MCP.
-    "mcp>=1.24,<2",
-    "httpx>=0.28.1,<0.29",
+    "mcp>=1.24,<3",
+    "httpx>=0.28.1,<0.30",
     "pydantic>=2.13.5,<3",
     "pydantic-settings>=2.15,<3",
     "click>=8.2,<9",
@@ -32,7 +32,7 @@ dependencies = [
     "uvicorn>=0.35,<1",
     "jinja2>=3.1,<4",
     # Process-local state: conversations, proposals, approvals, receipts, and threads.
-    "duckdb>=1.4,<2",
+    "duckdb>=1.4,<3",
     # Simulation, and the numerical work behind budget allocation.
     "numpy>=2.1,<3",
     # Account timezones on hosts without a system zone database.
